@@ -1,8 +1,6 @@
 ---
 title: The Joys of HAZ
 layout: single
-aliases:
-  - /how-much-joy-can-haz-bring-you
 ---
 
 {{< haz_do add="list_toc" >}}
