@@ -3,6 +3,8 @@ title: The Joys of HAZ
 layout: single
 ---
 
+HAZ is packed with deliberate joys — architecture, shortcodes, settings, search, and more. This page is the taste test. Each item below earns its own How To later; for now, skim the list and pick what makes you grin.
+
 {{< haz_do add="list_toc" >}}
 - [Intentional Architecture](#architecture)
 - [Fueled By Atomic Design](#atomic-design)
