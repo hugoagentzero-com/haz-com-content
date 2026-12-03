@@ -1,11 +1,25 @@
 ---
-title: How Much Joy Can HAZ Bring You?
+title: The Joys of HAZ
 layout: single
+aliases:
+  - /how-much-joy-can-haz-bring-you
 ---
 
 {{< haz_do add="list_toc" >}}
 - [Intentional Architecture](#architecture)
 - [Fueled By Atomic Design](#atomic-design)
+- ["Let Hugo be Hugo"](#let-hugo-be-hugo)
+- [Router-driven](#router)
+- [The One & Only sysManifest](#sysmanifest)
+- [It's CM-eSque](#cms)
+- [SEO and Head Tags At Your Service](#head-tags)
+- [Shortcode: haz_img](#haz_img)
+- [Shortcode: haz_tbd](#haz_tbd)
+- [Accessibility Matters](#accessibility)
+- [Empowering Settings](#settings)
+- [Simple Site Search via Pagefind](#site-search)
+- [Also Available Out of the Box](#site-out-of-the-box)
+- [But wait! There's more... To come...](#but-wait-theres-more)
 {{< /haz_do >}}
 
 ## Features 
