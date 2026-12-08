@@ -5,7 +5,7 @@ layout: single
 
 Industry-standard head tags HAZ ships natively. Clinical reference lives here (and will grow). Blog soapbox stays elsewhere.
 
-{{< haz_do add="list_nav" >}}
+{{< haz_do add="list_toc" >}}
 - Foundation
   - favicon_000
   - document_title_000
