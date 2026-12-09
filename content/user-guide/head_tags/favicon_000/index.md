@@ -19,22 +19,10 @@ Renders `<link>` tags from `props.links` in order to add the site’s favicon.
 - Put them in the child’s `static/` folder, replacing the HAZ files that are included by defaults
 
 If you want to use different filenames you have two options: 
-- Update the sysManifest
-- In your Child, create a custom preset, using Core's _preset_example.yaml in the favicon_000 folder as starter boilerplate.
+- Update the sysManifest to use your custom filenames.
+- In your Child, create a custom preset, using Core's `_preset_example.yaml` in the `favicon_000` folder as starter boilerplate. Be sure to update the `sysManifest.yaml` with that path + filename.
 
 ## Preset: Defaults.yaml
-
-```yaml
-defaults:
-  links:
-    shortcut icon:
-      - href: /favicon_000.ico
-    icon:
-      - href: /favicon_000.svg
-        type: image/svg+xml
-merge_paths:
-  - - links
-```
 
 ```
 defaults:
@@ -50,7 +38,7 @@ merge_paths:
 
 ## sysManifest.yaml
 
-```yaml
+```
 favicon_000:
   enabled: true
   part:
