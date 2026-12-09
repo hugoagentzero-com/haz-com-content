@@ -7,5 +7,6 @@ Looking for something? Start here. This is the static manual for HAZ — pages, 
 
 {{< haz_do add="list_toc" >}}
 - [Getting Started](/user-guide/getting-started/)
+- [HAZ Checklist](/user-guide/haz-checklist/)
 - [SEO & Head Tags](/user-guide/head_tags/)
 {{< /haz_do >}}
