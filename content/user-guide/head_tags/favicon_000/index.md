@@ -5,22 +5,22 @@ layout: single
 
 ## Description
 
-Renders `<link>` tags from `props.links` in order to add the site’s favicon.
+Renders two `<link>` tags for the site’s icon and shortcut icon. It is included and enabled in the HAZ Child's sysManifest. 
+
+```
+<link href="/favicon_000.svg" rel="icon" type="image/svg+xml">
+<link href="/favicon_000.ico" rel="shortcut icon">
+```
 
 ## References
 
 - HAZ Core: [layouts/_partials/haz/atomic/atoms/head_tags/favicon_000](https://github.com/hugo-agent-zero/hugo-agent-zero-core/tree/main/layouts/_partials/haz/atomic/atoms/head_tags/favicon_000)
 - MDN: [The Link element](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/link)
 
-## Using favicon_000
-
+## Using This Atomic
 
 - You need two files: `favicon_000.ico` and `favicon_000.svg`
-- Put them in the child’s `static/` folder, replacing the HAZ files that are included by defaults
-
-If you want to use different filenames you have two options: 
-- Update the sysManifest to use your custom filenames.
-- In your Child, create a custom preset, using Core's `_preset_example.yaml` in the `favicon_000` folder as starter boilerplate. Be sure to update the `sysManifest.yaml` with that path + filename.
+- Put them in the child’s `static/` folder, replacing the HAZ files of the same names that are included as defaults / placeholders.
 
 ## Preset: Defaults.yaml
 
@@ -53,3 +53,12 @@ favicon_000:
       level: atoms
       inst: todo
 ```
+
+## FAQ
+
+{{< haz_do add="details" summary="Can I use different file names other than favicon_000.ico and favicon_000.svg?" >}}
+Yes, if you want to use different filenames you have two options: 
+- Update your Child's sysManifest to use your custom filenames.
+- In your Child, create a custom preset, using Core's `_preset_example.yaml` in the `favicon_000` folder as starter boilerplate. Be sure to update the `sysManifest.yaml` with your preset's path + filename.
+{{< /haz_do >}}
+
