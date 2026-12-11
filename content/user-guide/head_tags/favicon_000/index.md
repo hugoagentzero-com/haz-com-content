@@ -7,10 +7,11 @@ layout: single
 
 Renders two `<link>` tags for the site’s icon and shortcut icon. It is included and enabled in the HAZ Child's sysManifest. 
 
-```
+{{< haz_do add="callout" type="code" >}}
 <link href="/favicon_000.svg" rel="icon" type="image/svg+xml">
 <link href="/favicon_000.ico" rel="shortcut icon">
-```
+{{< /haz_do >}}
+
 
 ## References
 
@@ -24,7 +25,7 @@ Renders two `<link>` tags for the site’s icon and shortcut icon. It is include
 
 ## Preset: Defaults.yaml
 
-```
+{{< haz_do add="callout" type="code" >}}
 defaults:
   links:
     shortcut icon:
@@ -34,11 +35,12 @@ defaults:
         type: image/svg+xml
 merge_paths:
   - - links
-```
+{{< /haz_do >}}
+
 
 ## sysManifest.yaml
 
-```
+{{< haz_do add="callout" type="code" >}}
 favicon_000:
   enabled: true
   part:
@@ -52,7 +54,7 @@ favicon_000:
       child: favicon_false
       level: atoms
       inst: todo
-```
+{{< /haz_do >}}
 
 ## FAQ
 
