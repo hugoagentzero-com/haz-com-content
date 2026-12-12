@@ -8,7 +8,7 @@ Industry-standard head tags HAZ ships natively. Clinical reference lives here (a
 {{< haz_do add="list_toc" >}}
 - Foundation
   - [favicon_000](/user-guide/head_tags/favicon_000/)
-  - document_title_000
+  - [document_title_000](/user-guide/head_tags/document_title_000/)
   - meta_html_basic_000
   - meta_html_critical_000
   - meta_html_global_000
