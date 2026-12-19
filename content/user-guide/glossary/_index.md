@@ -5,7 +5,7 @@ layout: single
 
 Short definitions for terms used in the User Guide. Outside references stay linked from the term when they help.
 
-**Atomic Design** - A design methodology created by Brad Frost. User Interfaces ([UI](#user-interface)) are built from small parts (atoms) that combine into larger parts (molecules, organisms) and, finally, pages. HAZ is influenced and inspired by Atomic Design, although HAZ does not claim to be an Atomic Design purist. Read more at [atomicdesign.bradfrost.com](https://atomicdesign.bradfrost.com/). See also: [Atomics](#atomic).
+**Atomic Design** - A design methodology created by Brad Frost. User Interfaces ([UI](#user-interface)) are built from small parts (atoms) that combine into larger parts (molecules, organisms) and, finally, pages. HAZ is influenced and inspired by Atomic Design, although HAZ does not claim to be an Atomic Design purist. Read more at [atomicdesign.bradfrost.com](https://atomicdesign.bradfrost.com/). See also: [Atomics](#atomics).
 {#atomic-design}
 
 **Atomics** - An HAZ-centric term, an abbreviated reference to Atomic Design. HAZ Atomics are reusable building blocks. Small, basic Atomics are used to build larger, more complex Atomics, all the way up to an entire page.
@@ -31,7 +31,7 @@ Short definitions for terms used in the User Guide. Outside references stay link
 **HAZ Content** - The pages, posts, presets, and CMS data of a site, kept in their own repo and imported by the HAZ Child as a [Hugo Module](#hugo-modules). See also: [HAZ Child](#haz-child), [HAZ Core](#haz-core), [Hugo Modules](#hugo-modules).
 {#haz-content}
 
-**HAZ Core** - The HAZ foundation: shared Atomics, helpers, shortcodes, and base CSS, shipped as a [Hugo Module](#hugo-modules). An HAZ Child imports it. See also: [HAZ Child](#haz-child), [HAZ Content](#haz-content), [Atomics](#atomic).
+**HAZ Core** - The HAZ foundation: shared Atomics, helpers, shortcodes, and base CSS, shipped as a [Hugo Module](#hugo-modules). An HAZ Child imports it. See also: [HAZ Child](#haz-child), [HAZ Content](#haz-content), [Atomics](#atomics).
 {#haz-core}
 
 **Helper** - A generic `fn_` partial reused to build or run an Atomic, such as `fn_tag_tag_open`.
@@ -67,5 +67,5 @@ Short definitions for terms used in the User Guide. Outside references stay link
 {#sysmanifest}
 - See also: [Atomics](#atomics)
 
-**User Interface (UI)** - The part of a website that people see and use: layout, text, images, buttons, and navigation. HAZ builds the UI from Atomics. See also: [Atomics](#atomic), [Atomic Design](#atomic-design).
+**User Interface (UI)** - The part of a website that people see and use: layout, text, images, buttons, and navigation. HAZ builds the UI from Atomics. See also: [Atomics](#atomics), [Atomic Design](#atomic-design).
 {#user-interface}

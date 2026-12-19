@@ -8,7 +8,7 @@ Hugo templates do not have traditional functions. HAZ uses [partials](/user-guid
 
 {{< haz_do add="list_toc" >}}
 ** HAZ, for the sake of discussion and organization, has two types of functions:**
-- [Helpers](#helpers) - Universal snippets created to be reused in a "don't repeat yourself" ([DRY](/user-guide/glossary/#dry)) sorta way. 
+- [Helpers](#helpers) - Universal snippets created to be reused in a "don't repeat yourself" ([DRY](/user-guide/glossary/#dont-repeat-yourself)) sorta way. 
 - [Specialized](#specialized) - Snippets for specific use cases created to help simplify the code by following the [Single Responsibility Principle](/user-guide/glossary/#single-responsibility-principle).
 
 {{< /haz_do >}}
