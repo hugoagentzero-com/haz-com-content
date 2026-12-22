@@ -5,21 +5,21 @@ layout: single
 
 Short definitions for terms used in the User Guide. Outside references stay linked from the term when they help.
 
-**Atomic Design** - A design methodology created by Brad Frost. User Interfaces ([UI](#user-interface)) are built from small parts (atoms) that combine into larger parts (molecules, organisms) and, finally, pages. HAZ is influenced and inspired by Atomic Design, although HAZ does not claim to be an Atomic Design purist. Read more at [atomicdesign.bradfrost.com](https://atomicdesign.bradfrost.com/). See also: [Atomics](#atomics).
+**Atomic Design** - A design methodology created by Brad Frost ([atomicdesign.bradfrost.com](https://atomicdesign.bradfrost.com/)). User Interfaces ([UI](#user-interface)) are built from small parts (atoms) that combine into larger parts (molecules, organisms) and, finally, pages. HAZ is inspired by Atomic Design, although HAZ does not claim to be an Atomic Design purist.
 {#atomic-design}
+- See also: [Atomics](#atomics)
 
-**Atomics** - An HAZ-centric term, an abbreviated reference to Atomic Design. HAZ Atomics are reusable building blocks. Small, basic Atomics are used to build larger, more complex Atomics, all the way up to an entire page.
+**Atomics** - An HAZ-centric term, an abbreviated reference to [Atomic Design](#atomic-design). HAZ Atomics are reusable building blocks. Small, basic Atomics are used to build larger, more complex Atomics, all the way up to an entire page.
 {#atomics}
--  See also: [Atomic Design](#atomic-design), [Don't Repeat Yourself (DRY)](#dont-repeat-yourself).
+- See also: [Don't Repeat Yourself (DRY)](#dont-repeat-yourself)
 
-**Build Process** - The step where Hugo combines [HAZ Core](#haz-core), [HAZ Child](#haz-child), and [HAZ Content](#haz-content) into the finished website. Read more in the Hugo docs: [hugo](https://gohugo.io/commands/hugo/). 
+**Build Process** - The step where Hugo combines [HAZ Core](#haz-core), [HAZ Child](#haz-child), and [HAZ Content](#haz-content) into the finished website. Read more in the Hugo docs: [GoHugo.io](https://gohugo.io/commands/hugo/).
 {#build-process}
 - See also: [Hugo Modules](#hugo-modules)
 
-**Don’t Repeat Yourself (DRY)** - In software development, the principle that identical sub-sections of code should be consolidated into a single [Source of Truth (SOT)](#source-of-truth) and be made available to any potential consumers of the service it provides. DRY reduces redundancy and increases consistency and maintainability.
+**Don’t Repeat Yourself (DRY)** - In software development, the principle that identical sub-sections of code should be consolidated into a single [Source of Truth (SOT)](#source-of-truth) and be made available to any potential consumers of the service it provides. In layperson's terms, DRY is similar to a form letter. You use a form letter because you don't want to do the same thing in perhaps lightly different ways, and therefore also not getting consistent results. DRY reduces redundancy and increases consistency and maintainability. Read more on Wikipedia: [Don't repeat yourself](https://en.wikipedia.org/wiki/Don%27t_repeat_yourself).
 {#dont-repeat-yourself}
-
-- See also: [Single Responsibility Principle](#single-responsibility-principle)
+- See also: [Atomics](#atomics), [Single Responsibility Principle (SRP)](#single-responsibility-principle)
 
 **Front Matter** - The YAML or TOML block at the top of a content file. Page settings, including some head tag values, can live there.
 {#front-matter}
@@ -33,6 +33,10 @@ Short definitions for terms used in the User Guide. Outside references stay link
 
 **HAZ Core** - The HAZ foundation: shared Atomics, helpers, shortcodes, and base CSS, shipped as a [Hugo Module](#hugo-modules). An HAZ Child imports it. See also: [HAZ Child](#haz-child), [HAZ Content](#haz-content), [Atomics](#atomics).
 {#haz-core}
+
+**Hugo Agent Zero (HAZ) - A forward-thinking Hugo theme that identifies as a "theme-work". 
+{#haz}
+- See also: [GoHugo.io](https://gohugo.io)
 
 **Helper** - A generic `fn_` partial reused to build or run an Atomic, such as `fn_tag_tag_open`.
 {#helper}
