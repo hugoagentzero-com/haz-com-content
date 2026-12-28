@@ -66,13 +66,14 @@ Short definitions for terms used in the User Guide. Outside references stay link
 **hugo.yaml** - Hugo’s main settings file for a site. The `hugo.yaml` holds site-wide settings such as the site name, the public web address, menus, and taxonomies. HAZ uses the [YAML](#yaml) file format, while other Hugo themes might use .json or TOML. HAZ keeps `hugo.yaml` in the [HAZ Child](#haz-child). Read more in the Hugo docs: [GoHugo.io](https://gohugo.io/configuration/).
 {#hugo-yaml}
 
-**Mobile-first** - TODO
+**Mobile-first** - As the majority of internet usage shifted from desktop to mobile, the idea of mobile-first - popularized by Luke Wroblewski ([https://www.lukew.com/ff/933/mobile-first](https://www.lukew.com/ff/933/mobile-first)) - was born. It prioritizes the design and development of the phone and tablet experience (over the desktop experience). Mobile-first acknowledges that building such experiences can be more challenging due to less screen space, often slower connection speeds, and users' context.
 {#mobile-first}
+- See also: [Responsive Web Design (RWD)](#responsive-web-design)
 
-**Page Method** - A Hugo value on the current page, such as `.Title` or `.Permalink`. In presets, authors write the method name as a quoted string, such as `".Title"`.
+**Page Method** - A Hugo term for a piece of information about the current page, such as its title (`.Title`) or its web address (`.Permalink`). Read more in the Hugo docs: [GoHugo.io](https://gohugo.io/methods/page/).
 {#page-method}
 
-**Partials** - A Hugo template fragment. HAZ uses partials, prefixed with `fn_`, where a traditional function would otherwise live.
+**Partials** - A Hugo term for a reusable piece of a template, such as a header or a footer, kept in its own file and included where it is needed. A partial is usually of file type `.html`. Read more in the Hugo docs: [GoHugo.io](https://gohugo.io/templates/types/#partial).
 {#partials}
 
 **Preset** - A YAML file that supplies values for an Atomic. HAZ Child presets live under `content/presets/`.
