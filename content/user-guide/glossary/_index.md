@@ -5,26 +5,59 @@ layout: single
 
 Short definitions for terms used in the User Guide. Outside references stay linked from the term when they help.
 
+Layout test (first five, closed details). Originals stay below.
+
+{{< haz_do add="details" summary="Accessibility" >}}
+A speciality within web development for making a website usable by as many people as possible. In practice this includes things such as non-fixed font sizes, sufficient color contrast, and pages that work with [assistive technology](#assistive-technology). Accessibility is often referred to as #a11y on social media. In many countries, accessibility is also a legal requirement. Read more at [W3C: Introduction to Web Accessibility](https://www.w3.org/WAI/fundamentals/accessibility-intro/).
+
+- See also: [Responsive Web Design (RWD)](#responsive-web-design)
+{{< /haz_do >}}
+
+{{< haz_do add="details" summary="Answer Engine Optimization (AEO)" >}}
+Making a page the direct answer to a question, such as a featured snippet, a People Also Ask box, or a voice reply. While AEO's birth predates AI, AI's emphasis on summaries has pulled AEO from the shadows into the spotlight. Many AEO concepts and practices build on those established by [Search Engine Optimization (SEO)](#search-engine-optimization).
+
+- See also: [Generative Engine Optimization (GEO)](#generative-engine-optimization)
+{{< /haz_do >}}
+
+{{< haz_do add="details" summary="Assistive Technology (AT)" >}}
+Tools that help a person with disabilities use a computer or website. Examples include screen readers, screen magnifiers, voice control, and switch devices. A site that is built well works with these tools, so people can read, move around, and fill in forms. Read more at [W3C: Tools and Techniques](https://www.w3.org/WAI/people-use-web/tools-techniques/).
+
+- See also: [Accessibility](#accessibility)
+{{< /haz_do >}}
+
+{{< haz_do add="details" summary="Atomic Design" >}}
+A design methodology created by Brad Frost ([https://atomicdesign.bradfrost.com](https://atomicdesign.bradfrost.com/)). User Interfaces ([UI](#user-interface)) are built from small parts (atoms) that combine into larger parts (molecules, organisms) and, finally, pages. HAZ is inspired by Atomic Design, although HAZ does not claim to be an Atomic Design purist.
+
+- See also: [Atomics](#atomics)
+{{< /haz_do >}}
+
+{{< haz_do add="details" summary="Atomics" >}}
+An HAZ-centric term, an abbreviated reference to [Atomic Design](#atomic-design). HAZ Atomics are reusable building blocks. Small, basic Atomics are used to build larger, more complex Atomics, all the way up to an entire page.
+
+- See also: [Don't Repeat Yourself (DRY)](#dont-repeat-yourself)
+{{< /haz_do >}}
+
+---
 **Accessibility** - A speciality within web development for making a website usable by as many people as possible. In practice this includes things such as non-fixed font sizes, sufficient color contrast, and pages that work with [assistive technology](#assistive-technology). Accessibility is often referred to as #a11y on social media. In many countries, accessibility is also a legal requirement. Read more at [W3C: Introduction to Web Accessibility](https://www.w3.org/WAI/fundamentals/accessibility-intro/).
 {#accessibility}
 
 - See also: [Responsive Web Design (RWD)](#responsive-web-design)
-
+---
 **Answer Engine Optimization (AEO)** - Making a page the direct answer to a question, such as a featured snippet, a People Also Ask box, or a voice reply. While AEO's birth predates AI, AI's emphasis on summaries has pulled AEO from the shadows into the spotlight. Many AEO concepts and practices build on those established by [Search Engine Optimization (SEO)](#search-engine-optimization).
 {#answer-engine-optimization}
 
 - See also: [Generative Engine Optimization (GEO)](#generative-engine-optimization)
-
+---
 **Assistive Technology (AT)** - Tools that help a person with disabilities use a computer or website. Examples include screen readers, screen magnifiers, voice control, and switch devices. A site that is built well works with these tools, so people can read, move around, and fill in forms. Read more at [W3C: Tools and Techniques](https://www.w3.org/WAI/people-use-web/tools-techniques/).
 {#assistive-technology}
 
 - See also: [Accessibility](#accessibility)
-
+---
 **Atomic Design** - A design methodology created by Brad Frost ([https://atomicdesign.bradfrost.com](https://atomicdesign.bradfrost.com/)). User Interfaces ([UI](#user-interface)) are built from small parts (atoms) that combine into larger parts (molecules, organisms) and, finally, pages. HAZ is inspired by Atomic Design, although HAZ does not claim to be an Atomic Design purist.
 {#atomic-design}
 
 - See also: [Atomics](#atomics)
-
+---
 **Atomics** - An HAZ-centric term, an abbreviated reference to [Atomic Design](#atomic-design). HAZ Atomics are reusable building blocks. Small, basic Atomics are used to build larger, more complex Atomics, all the way up to an entire page.
 {#atomics}
 
