@@ -33,9 +33,12 @@ Short definitions for terms used in the User Guide. Outside references stay link
 {#dont-repeat-yourself}
 - See also: [Atomics](#atomics), [Single Responsibility Principle (SRP)](#single-responsibility-principle)
 
+**Folder Atomics** - An HAZ-centric term for a special type of [Atomic](#atomics). A good analogy - as mentioned in [Don't Repeat Yourself (DRY)](#dont-repeat-yourself) - is that a Folder Atomic is like a form letter. The `index.html` in the folder is the letter, and [presets](#presets) are the settings that are injected into the `index.html` to complete the letter. With this architecture, HAZ allows a Folder Atomic `index.html` to have different versions, while HAZ stays DRY. The presets can live in [HAZ Core](#haz-core) in the same folder as the `index.html`, or in the [HAZ Child](#haz-child). In either case, the [sysManifest](#sysmanifest) tells the [build process](#build-process) which preset to use.
+{#folder-atomics}
+
 **Front Matter** - A Hugo feature that lets each page have its own settings. The front matter sits in a block at the very top of the page's file, above the content. Front matter allows you to tell Hugo particular things about the page, such as the page `<title>`, the publish date, or the author. HAZ uses the file format [YAML](#yaml) for front matter. Read more in the Hugo docs: [GoHugo.io](https://gohugo.io/content-management/front-matter/).
 {#front-matter}
-- See also: [Preset](#preset)
+- See also: [Presets](#presets)
 
 **HAZ Child** - Often referred to as The Child or simply Child. An HAZ concept, similar to a WordPress [child theme](https://developer.wordpress.org/themes/advanced-topics/child-themes/). The Child is your site’s customized presentation layer ([hugo.yaml](#hugo-yaml), [sysManifest](#sysmanifest), unique CSS, custom [Atomics](#atomics), etc.) that - along with your [HAZ Content](#haz-content) - sits on top of a shared foundation (i.e., [HAZ Core](#haz-core)). These three silos - HAZ Child, HAZ Core and HAZ Content; each a [Hugo module](#hugo-modules) - are combined during the Hugo [build process](#build-process) to produce your website.
 {#haz-child}
@@ -50,7 +53,7 @@ Short definitions for terms used in the User Guide. Outside references stay link
 
 **Helpers** - In software development, small reusable pieces of code that do one common - albeit routine - job in order to eliminate duplication, confusion, and sprawl. Helpers are sometimes called utilities. HAZ offers CSS helpers (utility classes) and HTML helpers ([partials](#partials)). The latter are prefixed with `fn_` which is shorthand for function.
 {#helpers}
-- See also: [Don't Repeat Yourself (DRY)](#dont-repeat-yourself), [Specialized Function](#specialized-function)
+- See also: [Don't Repeat Yourself (DRY)](#dont-repeat-yourself), [Specialized Functions](#specialized-functions)
 
 **Hugo** - A [static site generator](#static-site-generator) written in the programming language Go that debuted in 2013. [Hugo Agent Zero](#hugo-agent-zero) is a Hugo theme. Read more in the Hugo docs: [GoHugo.io](https://gohugo.io).
 {#hugo}
@@ -76,17 +79,18 @@ Short definitions for terms used in the User Guide. Outside references stay link
 **Partials** - A Hugo term for a reusable piece of a template, such as a header or a footer, kept in its own file and included where it is needed. A partial is usually of file type `.html`. Read more in the Hugo docs: [GoHugo.io](https://gohugo.io/templates/types/#partial).
 {#partials}
 
-**Preset** - A YAML file that supplies values for an Atomic. HAZ Child presets live under `content/presets/`.
-{#preset}
+**Presets** - An HAZ-centric term. A [YAML](#yaml) file of settings that configures a [Folder Atomic](#folder-atomics) in a particular way. Presets allow a Folder Atomic to be reused in different ways without repeating the code (in the folder's `index.html`). One Folder Atomic + many Presets = [DRY (Don't Repeat Yourself)](#dont-repeat-yourself).
+{#presets}
 
-**Repo (aka Repository) - TODO.
+**Repository (Repo)** - A stored copy of a project’s files, plus the history of changes, maintained by a [version control system](#version-control-system). People usually just say repo, not repository. The HAZ architecture maintains [HAZ Core](#haz-core), [HAZ Child](#haz-child), and [HAZ Content](#haz-content) in separate repos. Read more on Wikipedia: [Repository (version control)](https://en.wikipedia.org/wiki/Repository_(version_control)).
 {#repo}
+- See also: [Hugo Modules](#hugo-modules)
 
 **Responsive Web Design (RWD)** - Designing a website so it works well on different screen sizes, from a phone to a desktop. The layout, images, and text adjust to the space available, so people do not have to pinch and zoom to read the page. Read more on Wikipedia: [Responsive web design](https://en.wikipedia.org/wiki/Responsive_web_design).
 {#responsive-web-design}
 - See also: [Accessibility](#accessibility), [Mobile-first](#mobile-first)
 
-**Shortcode** - TODO
+**Shortcode** - A Hugo term for a short "code" typed in a page’s content, and that code is replaced with something more elaborate during the [build process](#build-process). For example, HAZ ships with the `haz_img` shortcode; `{{</* haz_img name="full_widescreen" */>}}<img src="photo.jpg" alt="…">{{</* /haz_img */>}}` would yield a proper [Responsive Web Design (RWD)](#responsive-web-design) `<img>` tag. Read more in the Hugo docs: [GoHugo.io](https://gohugo.io/content-management/shortcodes/).
 {#shortcode}
 
 **Single Responsibility Principle (SRP)** - In software development, the idea that a function should do one duty and only one duty. Functions should not multi-task, so to speak. See [Wikipedia: Single-responsibility principle](https://en.wikipedia.org/wiki/Single-responsibility_principle).
@@ -95,25 +99,29 @@ Short definitions for terms used in the User Guide. Outside references stay link
 
 **Source of Truth (SOT)** - The single place a fact, snippet, or value lives. All other "consumers" read from that source instead of keeping their own copy - which add friction to updating if that value changes. Making a single update to the SOT ensures that every consumer remains consistent and in sync.
 {#source-of-truth}
-
 - See also: [Don't Repeat Yourself (DRY)](#dont-repeat-yourself)
 
+**Specialized Functions** - An HAZ-centric term. They are similar to `.html` [helpers](#helpers) in that both are [partials](#partials) prefixed with `fn_` (i.e., for function). In the context of HAZ, helpers denote functions used across the project; while Specialized Functions are crafted for silos within HAZ, so to speak. In either case, the goal is to follow the [Single Responsibility Principle (SRP)](#single-responsibility-principle).
+{#specialized-functions}
+- See also: [Don't Repeat Yourself (DRY)](#dont-repeat-yourself)
 
-**Specialized Function** - A specific `fn_` partial for an HAZ behavior authors meet in presets, page params, or sysManifest props.
-{#specialized-function}
-
-**Static Site Generator** - TODO.
+**Static Site Generator (SSG)** - A back-to-basics movement in web development toward building websites without a database. Instead of managing pages in a [Content Management System (CMS)](#content-management-system) such as WordPress, a static site generator keeps content in files (Markdown `.md`, HTML, and sometimes JSON or [YAML](#yaml)), and then uses a [build process](#build-process) to turn those files into a finished site. Since the pages aren't created / recreated on the fly, they are said to be static. The idea is that you do not need a CMS to have a website. [Hugo](#hugo) is a static site generator. Read more on Wikipedia: [Static site generator](https://en.wikipedia.org/wiki/Static_site_generator).
 {#static-site-generator}
 
-**sysManifest** - The backbone of the Hugo Agent Zero architecture; found in the [HAZ Child](#haz-child), it's a tree of settings defining the Atomics used to build the page of the website. 
+**sysManifest** - The backbone of the Hugo Agent Zero architecture; found in the [HAZ Child](#haz-child), it's a tree of settings defining the [Atomics](#atomics), and other settings used to build a HAZ-based website. 
 {#sysmanifest}
 - See also: [Atomics](#atomics)
 
 **User Interface (UI)** - The part of a website that people see and use: layout, text, images, buttons, and navigation. HAZ builds the UI from Atomics. See also: [Atomics](#atomics), [Atomic Design](#atomic-design).
 {#user-interface}
 
-**Web Performance Optimization (WPO)**  - TODO.
-{#web-performance-optimization}
+**Version Control System** - Software used to manage the creation and maintenance of software, mainly focused on keeping an organized history of changes to a project’s files. [Git (on Wikipedia)](https://en.wikipedia.org/wiki/Git) is the version control system most teams use today; [GitHub](https://github.com/hugo-agent-zero/hugo-agent-zero) is a common place to host Git [repos](#repo). Currently, HAZ requires using GitHub for repos, modules, and Pages. Read more on Wikipedia: [Version control](https://en.wikipedia.org/wiki/Version_control).
+{#version-control-system}
 
-**YAML** - TODO 
+**Web Performance Optimization (WPO)** - A speciality within web development for making a website load and respond as quickly as possible. In practice this includes things such as smaller files, fewer network requests, optimized images, and `<img>` tags crafted to best match the visitor's screen. Faster pages are easier to use, especially on phones and slower connections. Read more on Wikipedia: [Web Performance](https://en.wikipedia.org/wiki/Web_performance).
+{#web-performance-optimization}
+- See also: [Responsive Web Design (RWD)](#responsive-web-design)
+
+**YAML** - An industry standard for storing structured data, similar to JSON and others. HAZ prefers `.yaml` simply because it naturally supports commenting without compromising the data. Read more on Wikipedia: [YAML](https://en.wikipedia.org/wiki/YAML).
 {#yaml}
+- See also: [Content Management System (CMS)](#content-management-system), [Front Matter](#front-matter), [hugo.yaml](#hugo-yaml), [Presets](#presets)
