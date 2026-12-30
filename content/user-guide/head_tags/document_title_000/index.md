@@ -8,7 +8,7 @@ layout: single
 Renders the `<title>...</title>` tag; with optional prefix, suffix, and delimiter. It is included and enabled in the HAZ Child's sysManifest.
 
 {{< haz_do add="callout" type="code" >}}
-<title>document_title_000 | Hugo Agent Zero Child</title>
+<title>document_title_000 | Hugo Agent Zero</title>
 {{< /haz_do >}}
 
 
@@ -25,7 +25,7 @@ Renders the `<title>...</title>` tag; with optional prefix, suffix, and delimite
 ## Using This Atomic
 
 - Defaults use the current page title (`.Title`). That page method is resolved by [fn_get_page_value_from_string](/user-guide/essential_functions/fn_get_page_value_from_string/).
-- Set `title_suffix` in the child’s `content/presets/atomic/atoms/head_tags/document_title_000_00.yaml` to your site name. HAZ ships `Hugo Agent Zero Child`.
+- Set `title_suffix` in the child’s `content/presets/atomic/atoms/head_tags/document_title_000_00.yaml` to your site name. The Starter ships `Hugo Agent Zero Child`.
 
 ## Preset: Defaults.yaml
 
